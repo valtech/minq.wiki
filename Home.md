@@ -15,3 +15,9 @@ You can install the mocking DLLs using:
 ```
 PM> Install-Package Minq.Mocks
 ```
+
+You can install the caching DLLs using:
+
+```
+PM> Install-Package Minq.Caching
+```
