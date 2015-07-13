@@ -1,6 +1,6 @@
 # MINQ for Sitecore #
 
-Super light weight and high performance productivity library for Sitecore with great MVC, POCO and LINQ support. Providing complete mockability via your favourite dependency injection container.
+Super light weight high performance productivity library for Sitecore with great MVC, POCO and LINQ support. Providing complete mockability via your favourite dependency injection container.
 
 ## Installation via Nuget ##
 
