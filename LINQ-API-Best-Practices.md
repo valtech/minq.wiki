@@ -1,4 +1,4 @@
-# LINQ to Sitecore Tips #
+# Editing LINQ API Best Practices #
 
 ## Collections ##
 
