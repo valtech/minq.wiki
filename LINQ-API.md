@@ -1,4 +1,4 @@
-# LINQ to Sitecore #
+# LINQ API (a.k.a. LINQ to Sitecore) #
 
 Classes in the Minq.Linq namespace provide an API very similar in format to Microsoft's LINQ to XML.
 
