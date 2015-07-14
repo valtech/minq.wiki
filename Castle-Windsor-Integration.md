@@ -1,5 +1,3 @@
-# Using MINQ with Castle Windsor #
-
 Registering the core Sitecore dependencies:
 
 ```
