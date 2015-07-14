@@ -1,4 +1,3 @@
-## Using Autofac to inject Minq caching dependencies ##
 In an MVC.NET site an initializer can be setup to initialise the dependency injection framework. The example below shows how to do this for Autofac.
 
 Add the following to your AssemblyInfo.cs
