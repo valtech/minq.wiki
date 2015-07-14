@@ -1,5 +1,3 @@
-# Editing LINQ API Best Practices #
-
 ## Collections ##
 
 The LINQ to Sitecore API offers some strong performance advantages if certain conventions are followed when accessing collections.
