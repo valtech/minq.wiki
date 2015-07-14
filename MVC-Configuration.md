@@ -1,4 +1,4 @@
-# MVC Configuration #
+## MVC Configuration ##
 
 To get the Sitecore helper object, pages must inherit from SitecorePage`<TModel>`:
 
@@ -12,7 +12,7 @@ To get the Sitecore helper object, pages must inherit from SitecorePage`<TModel>
 </system.web.webPages.razor>
 ```
 
-# Binding Redirects #
+## Binding Redirects ##
 
 Depending on your verison of MVC you may need to add some binding redirects. This shows the redirects for MVC 5:
 
