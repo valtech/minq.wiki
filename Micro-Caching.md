@@ -1,5 +1,3 @@
-# Micro Caching #
-
 Sitecore can make a lot of requests to the database for a cold cache. If a lot of visitors hit your site (hundreds per second) then it is important to prevent multiple SQL requests for the same data. This solution combines fetch locking and micro caching to prevent cold start SQL flooding.
 
 To use the caching features of MINQ you will need the following nuget package:
