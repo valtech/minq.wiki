@@ -1,5 +1,3 @@
-# MVC Models for use with Razor #
-
 MINQ uses the POCO approach so models are just plain old C# classes. You must decorate your classes with attributes in certain circumstances.
 
 By default, if the property name is the same as the field name, MINQ will auto-map Sitecore fields to your POCO class. Otherwise you can override the field that supplies the property value:
