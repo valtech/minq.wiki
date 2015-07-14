@@ -1,5 +1,3 @@
-# MVC Razor #
-
 MINQ has been designed to work seamlessly with MVC, it supports the same model syntax you will be familiar with in normal MVC such as:
 
 ```
