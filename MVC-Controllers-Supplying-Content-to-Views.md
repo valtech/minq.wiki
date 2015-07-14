@@ -1,5 +1,3 @@
-# MVC Controllers Supplying Content to Views #
-
 Content is supplied to razor views using Sitecore controller renderings (a new type of rendering in Sitecore 7).
 
 An example controller is as follows (the hard coded GUIDs are just for demo purposes - MINQ gives you full LINQ query support over the Sitecore tree):
