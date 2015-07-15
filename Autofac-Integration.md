@@ -15,20 +15,11 @@ Now add the following class in the correct namespace
         {
             var container = new ContainerBuilder();
 
-            container.RegisterSource(new AnyConcreteTypeNotAlreadyRegisteredSource());
+            ......
 
-            container.RegisterAssemblyTypes(Assembly.Load("Minq")).AsImplementedInterfaces().InstancePerRequest();
-            container.RegisterAssemblyTypes(Assembly.Load("Minq.Sitecore")).AsImplementedInterfaces().InstancePerRequest();
-            container.RegisterAssemblyTypes(Assembly.Load("Minq.Sitecore")).AsImplementedInterfaces().InstancePerRequest();
-
-            container.RegisterControllers(Assembly.GetExecutingAssembly());
-
-            if (AppSettingsGuard.GetSafeValue("MinqCaching.Enabled", true))
-            {
-                RegisterMinqComponents(container);
-                RegisterMinqCachingComponents(container);
-            }
-
+            RegisterMinqComponents(container);
+            RegisterMinqCachingComponents(container);
+            
             _containerProvider = container.Build();
 
             DependencyResolver.SetResolver(new AutofacDependencyResolver(_containerProvider));
