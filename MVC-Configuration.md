@@ -1,5 +1,3 @@
-## MVC Configuration ##
-
 To get the Sitecore helper object, pages must inherit from SitecorePage`<TModel>`:
 
 ```
