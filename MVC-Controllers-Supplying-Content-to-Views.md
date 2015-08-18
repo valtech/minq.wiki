@@ -36,4 +36,4 @@ public class DemoController : Controller
 }
 ```
 
-It is trongly recomended you set up Dependency Injection to inject the necessary SContent and SRequest object into your controller.
+It is strongly recommended you set up Dependency Injection to inject the necessary SContent and SRequest object into your controller.
