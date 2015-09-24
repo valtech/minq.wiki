@@ -42,7 +42,7 @@ Now add the following class in the correct namespace
 
         private static void RegisterMinqCachingComponents(ContainerBuilder container)
         {
-            int timeoutMinutes = AppSettingsGuard.GetSafeValue("MinqCaching.TimeoutMinutes", 1440);
+            int timeoutMinutes = 30;
 
             container.Register(c => new MicroCachedRespositoryDecorator<SitecoreItemKey, SItem>(
                                 new FetchLockedRepository<SitecoreItemKey, SItem>(),
