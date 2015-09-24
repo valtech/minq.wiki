@@ -15,6 +15,8 @@ Now add the following class in the correct namespace
         {
             var container = new ContainerBuilder();
 
+            container.RegisterControllers(Assembly.GetExecutingAssembly());
+            
             ......
 
             RegisterMinqComponents(container);
