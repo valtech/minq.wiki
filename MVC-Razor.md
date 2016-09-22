@@ -41,11 +41,20 @@ Link:
 </div>
 
 Edit frame:
+public class NewsArticlesModel
+{
+    public IEnumerable<NewsArticleModel> Articles { get; set; }
+}
 <div>
-@Sitecore.Editor(
-@<div>
-   Hello @Sitecore.FieldFor(c => c.SampleItem.Title)
-</div>, new { title = "hello" }
-)
+@Sitecore.PageEditor(
+    @<ul>
+        @foreach (var article in Model.Articles)
+        {
+            <li>@Sitecore.Helper(article).FieldFor(b => b.Title)</li>
+        }
+    </ul>
+    ,
+    new { title = "News Articles", buttons = "/sitecore/content/Applications/WebEdit/Edit Frame Buttons/NewsArticles" }
+    )
 </div>
 ```
