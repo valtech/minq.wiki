@@ -45,6 +45,7 @@ public class NewsArticlesModel
 {
     public IEnumerable<NewsArticleModel> Articles { get; set; }
 }
+....
 <div>
 @Sitecore.PageEditor(
     @<ul>
