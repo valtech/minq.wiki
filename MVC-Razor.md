@@ -17,6 +17,14 @@ Which can be tailored using more advanced syntax than normal MVC:
    Sitecore.FieldFor(c => c.SampleItem.Title, new { @class = "fred" }))
 ```
 
+If you want to push children from a loop into `.FieldFor` then you can use the `.Helper` extension e.g.:
+```
+@foreach (var listItem in Model.Items)
+{
+	<li>@Sitecore.Helper(listItem).FieldFor(l => l.ItemText)</li>
+}
+```
+
 A full example:
 
 ```
